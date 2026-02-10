@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #1e1f25;
+  color: #fff;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #16171d;
+  padding: 20px;
+}
+
+.logo {
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  padding: 10px;
+  color: #bbb;
+  cursor: pointer;
+}
+
+.sidebar li.active,
+.sidebar li:hover {
+  background: #2a2b34;
+  color: #fff;
+  border-radius: 8px;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+
+}
+
+.card {
+  background: #2a2b34;
+  padding: 20px;
+  border-radius: 12px;
+  width: 200px;
+  flex-grow: 1;
+}
+
+.card.highlight {
+  background: #9fa8ff;
+  color: #000;
+}
+
+.card span {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.topsec {
+
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.searchbar {
+
+  padding: 5px;
+  border-radius: 12px;
+  border: none;
+  background: #2a2b34;
+  flex-grow: 1;
+}
+
+/* Table */
+.invoices {
+  background: #2a2b34;
+  padding: 20px;
+  border-radius: 12px;
+  flex: 1;
+  flex-direction: row;
+}
+
+.table-box {
+
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+table {
+  width: 100%;
+  margin-top: 10px;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  color: #aaa;
+}
+
+.paid {
+  color: #4caf50;
+}
+
+.unpaid {
+  color: #ff9800;
+}
+
+
+@media screen and (max-width: 600px){
+  .app {
+    flex-direction: column;
+  }
+
+  .cards {
+    flex-direction:column;
+
+  }
+
+  .card {
+    width: 100%;
+
+  }
+
+  .table-box {
+
+    flex-direction: column;
+  }
+}
